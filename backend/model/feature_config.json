@@ -1,4 +1,5 @@
-{
+backend/model/final_risk_model.json    ← Your trained XGBoost model
+backend/model/feature_config.json      ← Already included in the repo{
   "feature_order": [
     "TransactionAmt",
     "log_amount",

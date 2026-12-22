@@ -8,6 +8,7 @@ Startup sequence:
 4. Init SHAP explainer
 5. Register routers
 """
+
 from contextlib import asynccontextmanager
 from pathlib import Path
 
@@ -66,12 +67,14 @@ app = FastAPI(
         "Provides real-time transaction risk assessment, SHAP-based explainability, "
         "and structured risk decisions."
     ),
+    
     version=settings.app_version,
     lifespan=lifespan,
     docs_url="/docs",
     redoc_url="/redoc",
     openapi_url="/openapi.json",
 )
+
 
 # ── CORS ───────────────────────────────────────────────────────────────────────
 app.add_middleware(
